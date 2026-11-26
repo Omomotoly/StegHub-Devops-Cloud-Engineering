@@ -1,0 +1,42 @@
+[submodule "01_LAMP_Stack"]
+	path = 01_LAMP_Stack
+	url = https://github.com/Omomotoly/lamp-stack-implementation.git
+[submodule "lamp-stack-implementation"]
+	path = 01_LAMP_STACK
+	url = https://github.com/Omomotoly/lamp-stack-implementation.git
+[submodule "lemp-stack-implementation"]
+	path = 02_LEMP_STACK
+	url = https://github.com/Omomotoly/lemp-stack-implementation.git
+[submodule "03_MERN_STACK"]
+	path = 03_MERN_STACK
+	url = https://github.com/Omomotoly/mern-stack-implementation.git
+[submodule "04_MEAN_STACK"]
+	path = 04_MEAN_STACK
+	url = https://github.com/Omomotoly/mean-stack-implementation.git
+[submodule "05_CLIENT_SERVER_ARCHITECTURE"]
+	path = 05_CLIENT_SERVER_ARCHITECTURE
+	url = https://github.com/Omomotoly/mean-stack-implementation.git
+[submodule "06_WEB_SOLUTION_WITH_WORDPRESS"]
+	path = 06_WEB_SOLUTION_WITH_WORDPRESS
+	url = https://github.com/Omomotoly/web-solution-with-wordpress.git
+[submodule "07_DEVOPS_TOOLING_WEBSITE"]
+	path = 07_DEVOPS_TOOLING_WEBSITE
+	url = https://github.com/Omomotoly/devops-tooling-website.git
+[submodule "08_LOAD_BALANCER_WITH_APACHE"]
+	path = 08_LOAD_BALANCER_WITH_APACHE
+	url = https://github.com/Omomotoly/load-balancer-solution-with-apache.git
+[submodule "09_TOOLING_WEBSITE_WITH_CI_JENKINS"]
+	path = 09_TOOLING_WEBSITE_WITH_CI_JENKINS
+	url = https://github.com/Omomotoly/tooling-website-deployment-automation-with-ci.git
+[submodule "10_LOAD_BALANCER_WITH_NGINX_SSL_TLS"]
+	path = 10_LOAD_BALANCER_WITH_NGINX_SSL_TLS
+	url = https://github.com/Omomotoly/load-balancer-solution-nginx-and-ssl-tls
+[submodule "11_ANSIBLE_CONFIG_MGT"]
+	path = 11_ANSIBLE_CONFIG_MGT
+	url = https://github.com/Omomotoly/ansible-config-mgt
+[submodule "12_ANSIBLE_REFACTORING_AND_STATIC-ASSIGNMENTS"]
+	path = 12_ANSIBLE_REFACTORING_AND_STATIC-ASSIGNMENTS
+	url = https://github.com/Omomotoly/ansible-refactoring-static-assignments.git
+[submodule "13_ANSIBLE_DYNAMIC_ASSIGNMENTS"]
+	path = 13_ANSIBLE_DYNAMIC_ASSIGNMENTS
+	url = https://github.com/Omomotoly/ansible-dynamic-assignments.git
